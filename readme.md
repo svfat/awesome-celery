@@ -19,6 +19,7 @@ General Celery related items.
 - [Celery GitHub](https://github.com/celery/celery) - Celery source code.
 - [Celery Pytest Plugin](https://pytest-celery.readthedocs.io) - Official pytest plugin for Celery.
 - [celery-tasks-checklist](https://github.com/vintasoftware/celery-tasks-checklist) - Useful checklist for building great Celery tasks.
+- [Celery in Dify](https://app.iceshore.ai/en/design/d65306af40d282b7f76.42180275/) - Unofficial diagram of self-hosted Dify that follows each feature through the Celery tasks queued in Redis and run by its worker.
 
 ## Administration and Monitoring
 
